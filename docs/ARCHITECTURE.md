@@ -137,7 +137,8 @@ sequenceDiagram
 | Layer | Technology | Version |
 |-------|-----------|---------|
 | Backend API | FastAPI | 0.111.x |
-| Language | Python | 3.11+ |
+| Frontend | React (craco) | 18.x |
+| Language | Python (Backend), JavaScript (Frontend) | 3.11+ / ES6+ |
 | ORM | SQLAlchemy | 2.0.x |
 | Database | SQLite (dev) / PostgreSQL (prod) | 3.x / 15.x |
 | Data Processing | Pandas, NumPy | 2.2.x |
