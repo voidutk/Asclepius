@@ -75,6 +75,7 @@ curl http://localhost:8000/modules
 docker-compose up --build
 # → Backend at http://localhost:8000
 # → PostgreSQL at localhost:5432
+# Note: The database automatically initializes on the first run.
 ```
 
 ## API Reference
